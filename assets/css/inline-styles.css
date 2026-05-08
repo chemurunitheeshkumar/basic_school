@@ -1,0 +1,19 @@
+/* Inline Styles - Moved to External CSS */
+
+/* Banner Section Background Images */
+.slide-item:nth-child(1) .image-layer {
+    background-image: url(../images/banner/banner-1.png);
+}
+
+.slide-item:nth-child(2) .image-layer {
+    background-image: url(../images/banner/banner-2.png);
+}
+
+.slide-item:nth-child(3) .image-layer {
+    background-image: url(../images/banner/banner-3.png);
+}
+
+/* Banner Pattern Layer */
+.banner-section .pattern-layer {
+    background-image: url(../images/shape/shape-18.png);
+}
